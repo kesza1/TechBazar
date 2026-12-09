@@ -6,6 +6,7 @@ import { Login } from './Pages/Login'
 
 import { createBrowserRouter, RouterProvider } from 'react-router'
 import { Layout } from './Components/Layout'
+import { AddProduct } from './Pages/AddProduct'
 const myRouter = createBrowserRouter([
     {
         path: '/',
@@ -13,8 +14,8 @@ const myRouter = createBrowserRouter([
         children: [
             { index: true, element: <Home /> },
             { path: 'products', element: <Products /> },
-       
             { path: 'login', element: <Login /> },
+                    { path: 'add-product', element: <AddProduct /> },
         ]
     }
 ])

@@ -55,6 +55,18 @@ const handleLogout = async()=>{
           >
             Termékek
           </NavLink>
+           
+         {isLoggedin && 
+  <NavLink
+    to="/add-product"
+    className={({ isActive }) =>
+      isActive ? "text-yellow-300" : "text-white hover:text-yellow-300"
+    }
+  >
+    Termék hozzáadása
+  </NavLink>
+}
+          
         </nav>
 
       </div>

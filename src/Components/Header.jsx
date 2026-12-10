@@ -66,6 +66,13 @@ const handleLogout = async()=>{
     Termék hozzáadása
   </NavLink>
 }
+<NavLink to="/profile" className='w-10 rounded-full'>
+    {user.photoURL
+        ? <img src={user.photoURL} alt="avatar" className='w-8 h-8 rounded-full object-cover' />
+        : <FaRegUserCircle />
+    }
+    <span className='text-[8px]'>{user.displayName}</span>
+</NavLink>
           
         </nav>
 
